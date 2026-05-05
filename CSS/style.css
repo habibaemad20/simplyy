@@ -152,16 +152,9 @@ body{
     height:100%;
     top:0;
     left:0;
-    background: linear-gradient(
-        180deg,
-        rgba(0,0,0,0.55),
-        rgba(0,0,0,0.75)
-    );
-
+    background: linear-gradient( 180deg,  rgba(0,0,0,0.55), rgba(0,0,0,0.75));
     z-index:1;
 }
-
-/* content */
 .hero-content{
     position:relative;
     z-index:2;
@@ -217,19 +210,15 @@ body{
 @media (max-width: 768px){
 
     .hero{
-        background-attachment: scroll;
-    }
-
+        background-attachment: scroll;}
     .hero h1{
         font-size:32px;
     }
-
-    .hero p{
-        font-size:16px;
-    }
-    .btn{
-        padding:10px 22px;
-    }
+     .btn{
+        padding:10px 22px;}
+    .hero  p{
+        font-size:16px}
+   
 }
 @media (max-width: 480px){
     .hero-content{
@@ -293,11 +282,6 @@ body{
         rgba(39,124,176,0.7),
         transparent
     );
-    -webkit-mask: 
-      linear-gradient(#000 0 0) content-box, 
-      linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-            mask-composite: exclude;
     transform: translateX(-120%);
     transition: 0.7s ease;
 }
@@ -489,7 +473,7 @@ body{
         font-size: 32px;
     }
 }
-/* ================= STRATEGY (PRO LEVEL) ================= */
+/* ================= stratgy================= */
 
 .strategy {
     display: flex;
@@ -738,7 +722,7 @@ body{
         font-size: 34px;
     }
 }
-/* ================= SERVICES (UPGRADED) ================= */
+/* =================services ================= */
 
 .services {
     padding: 90px 0;
@@ -764,37 +748,26 @@ body{
     margin: 12px auto 0;
     border-radius: 5px;
 }
-
-/* GRID FIX (الأهم) */
 .services-grid {
     width: 92%;
     max-width: 1200px;
     margin: auto;
-
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
-}
+    gap: 28px;}
 
-/* CARD DESIGN */
 .service {
     background: rgba(255, 255, 255, 0.8);
     backdrop-filter: blur(10px);
-
     padding: 30px 25px;
     border-radius: 16px;
 
     border: 1px solid rgba(0,0,0,0.06);
     box-shadow: 0 10px 30px rgba(0,0,0,0.06);
-
     text-align: left;
     position: relative;
-
     transition: all 0.4s ease;
-    overflow: hidden;
 }
-
-/* hover glow effect */
 .service::before {
     content: "";
     position: absolute;
@@ -810,15 +783,11 @@ body{
 .service:hover::before {
     transform: scale(1);
 }
-
-/* hover animation */
 .service:hover {
     transform: translateY(-10px) scale(1.02);
     box-shadow: 0 20px 50px rgba(0,0,0,0.12);
     border-color: rgba(59,144,198,0.25);
 }
-
-/* ICON */
 .service i {
     font-size: 26px;
     color: #3b90c6;
@@ -829,23 +798,17 @@ body{
 .service:hover i {
     transform: rotate(8deg) scale(1.1);
 }
-
-/* TITLE */
 .service h2 {
     font-size: 20px;
     margin-bottom: 10px;
     color: #111;
 }
-
-/* TEXT */
 .service p {
     color: #666;
     font-size: 14.5px;
     line-height: 1.6;
     margin-bottom: 18px;
 }
-
-/* LINK */
 .service a {
     text-decoration: none;
     font-weight: 600;
@@ -869,16 +832,12 @@ body{
     width: 100%;
 }
 
-/* ================= RESPONSIVE ================= */
-
 @media (max-width: 992px) {
     .services-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-
-    .services h1 {
-        font-size: 40px;
-    }
+ .services h1 {
+        font-size: 40px;  }
 }
 
 @media (max-width: 600px) {
@@ -986,9 +945,6 @@ body{
     background: linear-gradient(90deg, transparent, rgba(44,139,198,0.08), transparent);
     transition: 0.6s;
 }
-.about-us .about-box:hover::before {
-    left: 100%;
-}
 
 .about-us .about-box:hover {
     transform: translateY(-6px);
@@ -1067,7 +1023,7 @@ body{
     }
 }
 
-/* ================= OUR TEAM (ULTRA UX VERSION) ================= */
+/* ================= OUR TEAM ================= */
 
 .our-team {
     text-align: center;
@@ -1205,8 +1161,7 @@ body{
         transform: translateY(-10px) scale(1.02);
     }
 }
-/* end of our-team section */
-/* start of contact-us section */
+/* ===============start of contact-us===============*/
 .contact-us {
     background-color: #efdce7;
     text-align: center;
@@ -1342,8 +1297,8 @@ button:active {
         width: 100%;
     }
 }
-/* end of contact-us section */
-/* start footer section */
+/* end of contact-us  */
+/*================  footer================ */
 footer {
     padding: 90px 40px;
     display: flex;
@@ -1358,8 +1313,6 @@ footer {
     position: relative;
     overflow: hidden;
 }
-
-/* soft background glow */
 footer::before {
     content: "";
     position: absolute;
@@ -1370,8 +1323,6 @@ footer::before {
     right: -100px;
     filter: blur(30px);
 }
-
-/* columns */
 footer .lastt {
     width: 25%;
     min-width: 220px;
@@ -1384,8 +1335,6 @@ footer .lastt {
 footer .lastt:hover {
     transform: translateY(-5px);
 }
-
-/* titles */
 .lastt h3 {
     margin-bottom: 15px;
     font-size: 18px;
@@ -1393,7 +1342,6 @@ footer .lastt:hover {
     color: #ffffff;
     position: relative;
 }
-
 .lastt h3::after {
     content: "";
     width: 40px;
@@ -1403,13 +1351,10 @@ footer .lastt:hover {
     left: 0;
     bottom: -6px;
 }
-
-/* text */
 footer p {
     color: #cfcfcf;
 }
 
-/* links */
 footer a {
     display: block;
     color: #cfcfcf;
@@ -1424,15 +1369,12 @@ footer a:hover {
     color: #3498db;
     transform: translateX(5px);
 }
-
-/* social icons */
 .icons2 {
     display: flex;
     gap: 15px;
     font-size: 22px;
     margin-top: 10px;
 }
-
 .icons2 i {
     color: #bdbdbd;
     transition: all 0.3s ease;
@@ -1443,8 +1385,6 @@ footer a:hover {
     color: #3498db;
     transform: translateY(-3px) scale(1.1);
 }
-
-/* input */
 .lastt input {
     padding: 10px 15px;
     border-radius: 20px;
@@ -1462,8 +1402,6 @@ footer a:hover {
     transform: scale(1.03);
     box-shadow: 0 0 10px rgba(52,152,219,0.3);
 }
-
-/* button */
 .lastt button {
     padding: 8px 18px;
     border-radius: 20px;
